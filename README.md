@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Movie Matchmaker App
+
+A modern movie discovery application built with Next.js that allows users to swipe through movies, view details, and manage a watchlist.
+
+## Features
+
+- **Movie Discovery**: Swipe through a curated list of trending movies.
+- **Interactive UI**: smooth animations using Framer Motion.
+- **Detailed Info**: Click on a movie to see full details including trailers.
+- **Watchlist**: Save your favorite movies to a personal watchlist.
+- **Responsive Design**: Optimized for both desktop and mobile devices.
+
+## Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Data Source**: TMDB API
 
 ## Getting Started
 
-First, run the development server:
+Follow these instructions to get a copy of the project up and running on your local machine.
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1.  **Clone the repository:**
+
+    ```bash
+    git clone https://github.com/yourusername/movie-matchmaker-app.git
+    cd movie-matchmaker-app
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    ```
+
+### Environment Setup
+
+This project uses the TMDB API. You will need an API key to fetch movie data.
+
+1.  **Get a TMDB API Key:**
+
+    - Sign up at [The Movie Database (TMDB)](https://www.themoviedb.org/).
+    - Go to your account settings > API to generate a key.
+
+2.  **Configure Environment Variables:**
+
+    - Copy the example environment file:
+
+      ```bash
+      cp .env.example .env.local
+      ```
+
+      _(On Windows Command Prompt, use `copy .env.example .env.local`)_
+
+    - Open `.env.local` and paste your API key:
+      ```env
+      NEXT_PUBLIC_TMDB_API_KEY=your_actual_api_key_here
+      ```
+
+### Running the App
+
+Start the development server:
 
 ```bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This app is optimized for deployment on [Vercel](https://vercel.com/).
 
-## Learn More
+1.  Push your code to a GitHub repository.
+2.  Import the project into Vercel.
+3.  Add your `NEXT_PUBLIC_TMDB_API_KEY` to the Environment Variables in Vercel project settings.
+4.  Deploy!
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is open source and available under the [MIT License](LICENSE).
